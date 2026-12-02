@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "geradoEm": "2026-12-01T12:01:57.414080Z",
-    "ref": "2026-12-01T12:01:13.211435+00:00",
+    "geradoEm": "2026-12-02T12:01:43.025804Z",
+    "ref": "2026-12-02T12:01:06.095371+00:00",
     "fonte": "banco",
     "pipefy_fonte": "banco",
-    "etl_ultima_carga": "2026-11-30T22:01:18.144763",
+    "etl_ultima_carga": "2026-12-02T10:01:15.456684",
     "octadesk_disponivel": true,
     "imobiliar_disponivel": true
   },
@@ -27,12 +27,12 @@
         "Rescisão Loc.": 9.737,
         "Reparos": null,
         "Renovação": 8.88,
-        "Inadimplência": 6.497,
+        "Inadimplência": 6.509,
         "Vistorias": null,
-        "BackOffice": 7.717,
+        "BackOffice": 7.719,
         "DIRF/DARF": null,
         "WhatsApp": null,
-        "Ticket": 8.453
+        "Ticket": 8.484
       },
       "detalhes": [
         {
@@ -136,10 +136,10 @@
         },
         {
           "ok": 98,
-          "tot": 148,
-          "pct": 66.2,
+          "tot": 147,
+          "pct": 66.7,
           "peso": 2.5,
-          "score": 1.655,
+          "score": 1.667,
           "nome": "Inadimplência — Cobrança dos boletos em atraso",
           "meta": "abrir cobrança no atraso"
         },
@@ -153,11 +153,11 @@
           "meta": "receber antes do repasse"
         },
         {
-          "ok": 213,
-          "tot": 244,
+          "ok": 214,
+          "tot": 245,
           "pct": 87.3,
           "peso": 5,
-          "score": 4.365,
+          "score": 4.367,
           "nome": "BackOffice — Concluído <24h",
           "meta": "≤24h úteis"
         },
@@ -172,10 +172,10 @@
         },
         {
           "ok": 470,
-          "tot": 556,
-          "pct": 84.5,
+          "tot": 554,
+          "pct": 84.8,
           "peso": 10,
-          "score": 8.453,
+          "score": 8.484,
           "nome": "Tickets — SLA <4h úteis",
           "meta": "≤4h úteis"
         }
@@ -190,7 +190,7 @@
         "Inad: 49.0%",
         "Inad: 63.6%",
         "Inad: 65.4%",
-        "Inad: 66.2%"
+        "Inad: 66.7%"
       ],
       "pos": 1
     },
@@ -298,8 +298,8 @@
         "Vistorias": null,
         "BackOffice": 7.5,
         "DIRF/DARF": 6.452,
-        "WhatsApp": 8.978,
-        "Ticket": 8.393
+        "WhatsApp": 8.988,
+        "Ticket": 8.388
       },
       "detalhes": [
         {
@@ -420,29 +420,29 @@
           "meta": "antes de 29/05/2026"
         },
         {
-          "ok": 744,
-          "tot": 886,
-          "pct": 84.0,
+          "ok": 743,
+          "tot": 883,
+          "pct": 84.1,
           "peso": 6,
-          "score": 5.038,
+          "score": 5.049,
           "nome": "WhatsApp — Resposta ≤5min",
           "meta": "≤5min"
         },
         {
-          "ok": 131,
-          "tot": 133,
+          "ok": 129,
+          "tot": 131,
           "pct": 98.5,
           "peso": 4,
-          "score": 3.94,
+          "score": 3.939,
           "nome": "WhatsApp — Avaliações positivas",
           "meta": "% positivas"
         },
         {
-          "ok": 131,
-          "tot": 155,
-          "pct": 84.5,
+          "ok": 130,
+          "tot": 154,
+          "pct": 84.4,
           "peso": 5,
-          "score": 4.226,
+          "score": 4.221,
           "nome": "Tickets — SLA <4h úteis",
           "meta": "≤4h úteis"
         },
@@ -488,14 +488,14 @@
         "Com. Locação": null,
         "Cont. Locação": null,
         "Rescisão Loc.": 8.052,
-        "Reparos": 4.892,
+        "Reparos": 4.998,
         "Renovação": 5.4,
         "Inadimplência": null,
         "Vistorias": null,
         "BackOffice": 4.158,
         "DIRF/DARF": 5.0,
-        "WhatsApp": 8.616,
-        "Ticket": 7.806
+        "WhatsApp": 8.571,
+        "Ticket": 7.759
       },
       "detalhes": [
         {
@@ -553,20 +553,20 @@
           "meta": "≤15d corrido"
         },
         {
-          "ok": 42,
-          "tot": 50,
-          "pct": 84.0,
+          "ok": 43,
+          "tot": 51,
+          "pct": 84.3,
           "peso": 4,
-          "score": 3.36,
+          "score": 3.373,
           "nome": "Reparos — Orçamento <4h",
           "meta": "≤4h úteis"
         },
         {
-          "ok": 12,
-          "tot": 47,
-          "pct": 25.5,
+          "ok": 13,
+          "tot": 48,
+          "pct": 27.1,
           "peso": 6,
-          "score": 1.532,
+          "score": 1.625,
           "nome": "Reparos — Pós-venda ≤7d",
           "meta": "≤7d corrido"
         },
@@ -616,29 +616,29 @@
           "meta": "antes de 29/05/2026"
         },
         {
-          "ok": 1354,
-          "tot": 1714,
-          "pct": 79.0,
+          "ok": 1364,
+          "tot": 1744,
+          "pct": 78.2,
           "peso": 6,
-          "score": 4.74,
+          "score": 4.693,
           "nome": "WhatsApp — Resposta ≤5min",
           "meta": "≤5min"
         },
         {
-          "ok": 282,
-          "tot": 291,
-          "pct": 96.9,
+          "ok": 287,
+          "tot": 296,
+          "pct": 97.0,
           "peso": 4,
-          "score": 3.876,
+          "score": 3.878,
           "nome": "WhatsApp — Avaliações positivas",
           "meta": "% positivas"
         },
         {
           "ok": 133,
-          "tot": 237,
-          "pct": 56.1,
+          "tot": 241,
+          "pct": 55.2,
           "peso": 5,
-          "score": 2.806,
+          "score": 2.759,
           "nome": "Tickets — SLA <4h úteis",
           "meta": "≤4h úteis"
         },
@@ -655,12 +655,12 @@
       "pontosFort": [
         "RescADM: 100.0%",
         "Tkts: 100.0%",
-        "WA: 96.9%",
-        "Reparos: 84.0%"
+        "WA: 97.0%",
+        "Reparos: 84.3%"
       ],
       "pontosAten": [
         "BO: 20.0%",
-        "Reparos: 25.5%",
+        "Reparos: 27.1%",
         "Cont.ADM: 50.0%",
         "RescADM: 50.0%"
       ],
@@ -670,7 +670,7 @@
       "id": "tauise",
       "nome": "Tauise Oliveira",
       "cargo": "Assessora",
-      "nota": 4.25,
+      "nota": 4.23,
       "bonus": 1,
       "bonus_proc": "Cont. ADM",
       "bonus_por_proc": {
@@ -690,8 +690,8 @@
         "Vistorias": null,
         "BackOffice": 2.5,
         "DIRF/DARF": null,
-        "WhatsApp": 7.777,
-        "Ticket": 7.091
+        "WhatsApp": 7.672,
+        "Ticket": 7.096
       },
       "detalhes": [
         {
@@ -803,29 +803,29 @@
           "meta": "≤5d úteis"
         },
         {
-          "ok": 516,
-          "tot": 811,
-          "pct": 63.6,
+          "ok": 524,
+          "tot": 847,
+          "pct": 61.9,
           "peso": 6,
-          "score": 3.818,
+          "score": 3.712,
           "nome": "WhatsApp — Resposta ≤5min",
           "meta": "≤5min"
         },
         {
-          "ok": 97,
-          "tot": 98,
+          "ok": 100,
+          "tot": 101,
           "pct": 99.0,
           "peso": 4,
-          "score": 3.959,
+          "score": 3.96,
           "nome": "WhatsApp — Avaliações positivas",
           "meta": "% positivas"
         },
         {
-          "ok": 69,
-          "tot": 165,
-          "pct": 41.8,
+          "ok": 70,
+          "tot": 167,
+          "pct": 41.9,
           "peso": 5,
-          "score": 2.091,
+          "score": 2.096,
           "nome": "Tickets — SLA <4h úteis",
           "meta": "≤4h úteis"
         },
@@ -877,8 +877,8 @@
         "Vistorias": null,
         "BackOffice": null,
         "DIRF/DARF": null,
-        "WhatsApp": 6.679,
-        "Ticket": 4.755
+        "WhatsApp": 6.657,
+        "Ticket": 4.783
       },
       "detalhes": [
         {
@@ -945,11 +945,11 @@
           "meta": ">90d antes do venc"
         },
         {
-          "ok": 935,
-          "tot": 2004,
-          "pct": 46.7,
+          "ok": 936,
+          "tot": 2022,
+          "pct": 46.3,
           "peso": 6,
-          "score": 2.799,
+          "score": 2.777,
           "nome": "WhatsApp — Resposta ≤5min",
           "meta": "≤5min"
         },
@@ -963,11 +963,11 @@
           "meta": "% positivas"
         },
         {
-          "ok": 775,
-          "tot": 2379,
-          "pct": 32.6,
+          "ok": 787,
+          "tot": 2381,
+          "pct": 33.1,
           "peso": 6,
-          "score": 1.955,
+          "score": 1.983,
           "nome": "Tickets — SLA <4h úteis",
           "meta": "≤4h úteis"
         },
@@ -985,7 +985,7 @@
         "WA: 97.0%",
         "Tkts: 70.0%",
         "Cont.Loc: 54.3%",
-        "WA: 46.7%"
+        "WA: 46.3%"
       ],
       "pontosAten": [
         "Comercial: 0.0%",
@@ -1223,13 +1223,13 @@
         [
           "IM152",
           "IM152 - CLN 211 BLOCO D SALA 112",
-          "95d → 90 Dias desocupado",
+          "96d → 90 Dias desocupado",
           "✗"
         ],
         [
           "IM388",
           "IM388 - SCLN 412 BL D LT E 08 SALA 111",
-          "82d → 60 Dias desocupado",
+          "83d → 60 Dias desocupado",
           "✗"
         ]
       ]
@@ -2127,6 +2127,12 @@
           "✓"
         ],
         [
+          "IM1870",
+          "IM1870 VK1014 - SHIS QL 10 CONJ 02 CASA 04",
+          "1.3h",
+          "✓"
+        ],
+        [
           "IM1608",
           "IM1608 - SQNW 311 BL C APTO 511",
           "1.1h",
@@ -2238,12 +2244,6 @@
           "IM1867",
           "IM1867 - SQNW 310 BL D AP 105",
           "0.1h",
-          "✓"
-        ],
-        [
-          "IM#1484263632",
-          "SHIS QL 10 CONJ 02 CASA 04",
-          "0.0h",
           "✓"
         ],
         [
@@ -5017,7 +5017,7 @@
       ]
     },
     "vivi_bo_concl": {
-      "titulo": "Vivianne — BackOffice: Concluído <24h (213/244)",
+      "titulo": "Vivianne — BackOffice: Concluído <24h (214/245)",
       "cols": [
         "Imóvel",
         "Título",
@@ -5269,6 +5269,12 @@
           "IM#1438505045",
           "1826",
           "16.0h",
+          "✓"
+        ],
+        [
+          "IM#1484132461",
+          "RECEBIMENTO TOKIO MARINE",
+          "15.8h",
           "✓"
         ],
         [
@@ -7049,7 +7055,7 @@
       ]
     },
     "vivi_cobertura": {
-      "titulo": "Vivianne — Inadim.: Cobrança dos boletos em atraso (98/148)",
+      "titulo": "Vivianne — Inadim.: Cobrança dos boletos em atraso (98/147)",
       "cols": [
         "Categoria",
         "Quantidade",
@@ -7068,7 +7074,7 @@
         ],
         [
           "✗ Cobrança reativa (card criado depois do pagamento)",
-          "13",
+          "12",
           "✗"
         ]
       ]
@@ -7884,8 +7890,8 @@
       "rows": [
         [
           "Resposta ≤5min",
-          "935/2004",
-          "46.7%"
+          "936/2022",
+          "46.3%"
         ],
         [
           "Avaliações positivas",
@@ -7904,8 +7910,8 @@
       "rows": [
         [
           "SLA <4h úteis",
-          "775/2379",
-          "32.6%"
+          "787/2381",
+          "33.1%"
         ],
         [
           "Avaliações positivas",
@@ -7924,12 +7930,12 @@
       "rows": [
         [
           "Resposta ≤5min",
-          "744/886",
-          "84.0%"
+          "743/883",
+          "84.1%"
         ],
         [
           "Avaliações positivas",
-          "131/133",
+          "129/131",
           "98.5%"
         ]
       ]
@@ -7944,8 +7950,8 @@
       "rows": [
         [
           "SLA <4h úteis",
-          "131/155",
-          "84.5%"
+          "130/154",
+          "84.4%"
         ],
         [
           "Avaliações positivas",
@@ -7964,13 +7970,13 @@
       "rows": [
         [
           "Resposta ≤5min",
-          "1354/1714",
-          "79.0%"
+          "1364/1744",
+          "78.2%"
         ],
         [
           "Avaliações positivas",
-          "282/291",
-          "96.9%"
+          "287/296",
+          "97.0%"
         ]
       ]
     },
@@ -7984,8 +7990,8 @@
       "rows": [
         [
           "SLA <4h úteis",
-          "133/237",
-          "56.1%"
+          "133/241",
+          "55.2%"
         ],
         [
           "Avaliações positivas",
@@ -8004,12 +8010,12 @@
       "rows": [
         [
           "Resposta ≤5min",
-          "516/811",
-          "63.6%"
+          "524/847",
+          "61.9%"
         ],
         [
           "Avaliações positivas",
-          "97/98",
+          "100/101",
           "99.0%"
         ]
       ]
@@ -8024,8 +8030,8 @@
       "rows": [
         [
           "SLA <4h úteis",
-          "69/165",
-          "41.8%"
+          "70/167",
+          "41.9%"
         ],
         [
           "Avaliações positivas",
@@ -8044,8 +8050,8 @@
       "rows": [
         [
           "SLA <4h úteis",
-          "470/556",
-          "84.5%"
+          "470/554",
+          "84.8%"
         ]
       ]
     },
@@ -9362,7 +9368,7 @@
       ]
     },
     "gar_rep_orc": {
-      "titulo": "Gardênia — Reparos: Orçamento <4h (42/50)",
+      "titulo": "Gardênia — Reparos: Orçamento <4h (43/51)",
       "cols": [
         "Imóvel",
         "Título",
@@ -9641,6 +9647,12 @@
           "✓"
         ],
         [
+          "IM1592",
+          "IM1592- CNC 02 LOTE 10 LOJA 02",
+          "0.0h",
+          "✓"
+        ],
+        [
           "IM1666",
           "IM1666- SQS 405 BLOCO H APTO 107",
           "0.0h",
@@ -9673,7 +9685,7 @@
       ]
     },
     "gar_rep_pos": {
-      "titulo": "Gardênia — Reparos: Pós-venda ≤7d (12/47)",
+      "titulo": "Gardênia — Reparos: Pós-venda ≤7d (13/48)",
       "cols": [
         "Imóvel",
         "Título",
@@ -9948,6 +9960,12 @@
         [
           "IM1473",
           "IM1473- SHTN TRECHO 02 CONJUNTO 03 APTO 412",
+          "0.1d",
+          "✓"
+        ],
+        [
+          "IM1592",
+          "IM1592- CNC 02 LOTE 10 LOJA 02",
           "0.1d",
           "✓"
         ],
@@ -10425,7 +10443,7 @@
         [
           "IM1559",
           "IM1559 - SQS 310 BL I APTO 106",
-          "111.2h",
+          "135.2h",
           "✗"
         ],
         [
@@ -11624,7 +11642,7 @@
           "cls": "bad"
         },
         {
-          "v": "25.5%",
+          "v": "27.1%",
           "l": "Gardênia Pós-venda ≤7d",
           "cls": "bad"
         },
@@ -11647,16 +11665,16 @@
           "labels": [
             "Natália Orçamento <4h (17/18)",
             "Natália Pós-venda ≤7d (2/25)",
-            "Gardênia Orçamento <4h (42/50)",
-            "Gardênia Pós-venda ≤7d (12/47)",
+            "Gardênia Orçamento <4h (43/51)",
+            "Gardênia Pós-venda ≤7d (13/48)",
             "Tauise Orçamento <4h (16/25)",
             "Tauise Pós-venda ≤7d (3/14)"
           ],
           "data": [
             94.4,
             8.0,
-            84.0,
-            25.5,
+            84.3,
+            27.1,
             64.0,
             21.4
           ],
@@ -11678,7 +11696,7 @@
             "Tauise"
           ],
           "data": [
-            4.892,
+            4.998,
             4.258,
             3.846
           ],
@@ -11710,17 +11728,17 @@
           "nome": "Orçamento <4h",
           "resp": "Gardênia",
           "meta": "≤4h úteis",
-          "ok": 42,
-          "tot": 50,
-          "pct": 84.0
+          "ok": 43,
+          "tot": 51,
+          "pct": 84.3
         },
         {
           "nome": "Pós-venda ≤7d",
           "resp": "Gardênia",
           "meta": "≤7d corrido",
-          "ok": 12,
-          "tot": 47,
-          "pct": 25.5
+          "ok": 13,
+          "tot": 48,
+          "pct": 27.1
         },
         {
           "nome": "Orçamento <4h",
@@ -11750,7 +11768,7 @@
         },
         {
           "tipo": "neu",
-          "txt": "Volume de 179 cards no período."
+          "txt": "Volume de 181 cards no período."
         }
       ]
     },
@@ -11943,7 +11961,7 @@
           "cls": "bad"
         },
         {
-          "v": "66.2%",
+          "v": "66.7%",
           "l": "Vivianne Cobrança dos boletos",
           "cls": "ok"
         },
@@ -11967,14 +11985,14 @@
             "Vivianne Cobrança <8h úteis (199/226)",
             "Vivianne CredPago ≤15d (17/26)",
             "Vivianne Negativação ≤9d (14/22)",
-            "Vivianne Cobrança dos boletos e (98/148)",
+            "Vivianne Cobrança dos boletos e (98/147)",
             "Vivianne Recebido antes do repa (48/98)"
           ],
           "data": [
             88.1,
             65.4,
             63.6,
-            66.2,
+            66.7,
             49.0
           ],
           "metas": [
@@ -11992,7 +12010,7 @@
             "Vivianne"
           ],
           "data": [
-            6.497
+            6.509
           ],
           "colors": [
             "#000"
@@ -12029,8 +12047,8 @@
           "resp": "Vivianne",
           "meta": "abrir cobrança no atraso",
           "ok": 98,
-          "tot": 148,
-          "pct": 66.2
+          "tot": 147,
+          "pct": 66.7
         },
         {
           "nome": "Recebido antes do repasse",
@@ -12052,7 +12070,7 @@
         },
         {
           "tipo": "neu",
-          "txt": "Volume de 520 cards no período."
+          "txt": "Volume de 519 cards no período."
         }
       ]
     },
@@ -12188,7 +12206,7 @@
           "titulo": "Indicadores · BackOffice",
           "full": true,
           "labels": [
-            "Vivianne Concluído <24h (213/244)",
+            "Vivianne Concluído <24h (214/245)",
             "Vivianne Troca Titularidade <5d (61/91)",
             "Natália Pendência <24h (3/3)",
             "Natália Pendência Troca de Tit (2/4)",
@@ -12228,7 +12246,7 @@
             "Tauise"
           ],
           "data": [
-            7.717,
+            7.719,
             7.5,
             4.158,
             2.5
@@ -12246,8 +12264,8 @@
           "nome": "Concluído <24h",
           "resp": "Vivianne",
           "meta": "≤24h úteis",
-          "ok": 213,
-          "tot": 244,
+          "ok": 214,
+          "tot": 245,
           "pct": 87.3
         },
         {
@@ -12318,7 +12336,7 @@
         },
         {
           "tipo": "neu",
-          "txt": "Volume de 370 cards no período."
+          "txt": "Volume de 371 cards no período."
         }
       ]
     },
@@ -12420,7 +12438,7 @@
       "titulo": "Tickets (Octadesk)",
       "kpis": [
         {
-          "v": "32.6%",
+          "v": "33.1%",
           "l": "Caio SLA <4h úteis",
           "cls": "bad"
         },
@@ -12430,7 +12448,7 @@
           "cls": "ok"
         },
         {
-          "v": "84.5%",
+          "v": "84.8%",
           "l": "Vivianne SLA <4h úteis",
           "cls": "ok"
         },
@@ -12446,25 +12464,25 @@
           "titulo": "Indicadores · Ticket",
           "full": true,
           "labels": [
-            "Vivianne SLA <4h úteis (470/556)",
-            "Natália SLA <4h úteis (131/155)",
+            "Vivianne SLA <4h úteis (470/554)",
+            "Natália SLA <4h úteis (130/154)",
             "Natália Avaliações positivas (10/12)",
-            "Gardênia SLA <4h úteis (133/237)",
+            "Gardênia SLA <4h úteis (133/241)",
             "Gardênia Avaliações positivas (4/4)",
-            "Tauise SLA <4h úteis (69/165)",
+            "Tauise SLA <4h úteis (70/167)",
             "Tauise Avaliações positivas (2/2)",
-            "Caio SLA <4h úteis (775/2379)",
+            "Caio SLA <4h úteis (787/2381)",
             "Caio Avaliações positivas (7/10)"
           ],
           "data": [
-            84.5,
-            84.5,
+            84.8,
+            84.4,
             83.3,
-            56.1,
+            55.2,
             100.0,
-            41.8,
+            41.9,
             100.0,
-            32.6,
+            33.1,
             70.0
           ],
           "metas": [
@@ -12490,11 +12508,11 @@
             "Caio"
           ],
           "data": [
-            8.453,
-            8.393,
-            7.806,
-            7.091,
-            4.755
+            8.484,
+            8.388,
+            7.759,
+            7.096,
+            4.783
           ],
           "colors": [
             "#000",
@@ -12511,16 +12529,16 @@
           "resp": "Vivianne",
           "meta": "≤4h úteis",
           "ok": 470,
-          "tot": 556,
-          "pct": 84.5
+          "tot": 554,
+          "pct": 84.8
         },
         {
           "nome": "SLA <4h úteis",
           "resp": "Natália",
           "meta": "≤4h úteis",
-          "ok": 131,
-          "tot": 155,
-          "pct": 84.5
+          "ok": 130,
+          "tot": 154,
+          "pct": 84.4
         },
         {
           "nome": "Avaliações positivas",
@@ -12535,8 +12553,8 @@
           "resp": "Gardênia",
           "meta": "≤4h úteis",
           "ok": 133,
-          "tot": 237,
-          "pct": 56.1
+          "tot": 241,
+          "pct": 55.2
         },
         {
           "nome": "Avaliações positivas",
@@ -12550,9 +12568,9 @@
           "nome": "SLA <4h úteis",
           "resp": "Tauise",
           "meta": "≤4h úteis",
-          "ok": 69,
-          "tot": 165,
-          "pct": 41.8
+          "ok": 70,
+          "tot": 167,
+          "pct": 41.9
         },
         {
           "nome": "Avaliações positivas",
@@ -12566,9 +12584,9 @@
           "nome": "SLA <4h úteis",
           "resp": "Caio",
           "meta": "≤4h úteis",
-          "ok": 775,
-          "tot": 2379,
-          "pct": 32.6
+          "ok": 787,
+          "tot": 2381,
+          "pct": 33.1
         },
         {
           "nome": "Avaliações positivas",
@@ -12586,11 +12604,11 @@
         },
         {
           "tipo": "neg",
-          "txt": "Caio SLA <4h úteis: 32.6% — gargalo do processo."
+          "txt": "Caio SLA <4h úteis: 33.1% — gargalo do processo."
         },
         {
           "tipo": "neu",
-          "txt": "Volume de 3520 cards no período."
+          "txt": "Volume de 3525 cards no período."
         }
       ]
     },
@@ -12599,22 +12617,22 @@
       "titulo": "WhatsApp (Octadesk)",
       "kpis": [
         {
-          "v": "46.7%",
+          "v": "46.3%",
           "l": "Caio Resposta ≤5min",
           "cls": "bad"
         },
         {
-          "v": "84.0%",
+          "v": "84.1%",
           "l": "Natália Resposta ≤5min",
           "cls": "ok"
         },
         {
-          "v": "79.0%",
+          "v": "78.2%",
           "l": "Gardênia Resposta ≤5min",
           "cls": "ok"
         },
         {
-          "v": "63.6%",
+          "v": "61.9%",
           "l": "Tauise Resposta ≤5min",
           "cls": "ok"
         }
@@ -12625,23 +12643,23 @@
           "titulo": "Indicadores · WhatsApp",
           "full": true,
           "labels": [
-            "Natália Resposta ≤5min (744/886)",
-            "Natália Avaliações positivas (131/133)",
-            "Gardênia Resposta ≤5min (1354/1714)",
-            "Gardênia Avaliações positivas (282/291)",
-            "Tauise Resposta ≤5min (516/811)",
-            "Tauise Avaliações positivas (97/98)",
-            "Caio Resposta ≤5min (935/2004)",
+            "Natália Resposta ≤5min (743/883)",
+            "Natália Avaliações positivas (129/131)",
+            "Gardênia Resposta ≤5min (1364/1744)",
+            "Gardênia Avaliações positivas (287/296)",
+            "Tauise Resposta ≤5min (524/847)",
+            "Tauise Avaliações positivas (100/101)",
+            "Caio Resposta ≤5min (936/2022)",
             "Caio Avaliações positivas (162/167)"
           ],
           "data": [
-            84.0,
+            84.1,
             98.5,
-            79.0,
-            96.9,
-            63.6,
+            78.2,
+            97.0,
+            61.9,
             99.0,
-            46.7,
+            46.3,
             97.0
           ],
           "metas": [
@@ -12665,10 +12683,10 @@
             "Caio"
           ],
           "data": [
-            8.978,
-            8.616,
-            7.777,
-            6.679
+            8.988,
+            8.571,
+            7.672,
+            6.657
           ],
           "colors": [
             "#000",
@@ -12683,57 +12701,57 @@
           "nome": "Resposta ≤5min",
           "resp": "Natália",
           "meta": "≤5min",
-          "ok": 744,
-          "tot": 886,
-          "pct": 84.0
+          "ok": 743,
+          "tot": 883,
+          "pct": 84.1
         },
         {
           "nome": "Avaliações positivas",
           "resp": "Natália",
           "meta": "% positivas",
-          "ok": 131,
-          "tot": 133,
+          "ok": 129,
+          "tot": 131,
           "pct": 98.5
         },
         {
           "nome": "Resposta ≤5min",
           "resp": "Gardênia",
           "meta": "≤5min",
-          "ok": 1354,
-          "tot": 1714,
-          "pct": 79.0
+          "ok": 1364,
+          "tot": 1744,
+          "pct": 78.2
         },
         {
           "nome": "Avaliações positivas",
           "resp": "Gardênia",
           "meta": "% positivas",
-          "ok": 282,
-          "tot": 291,
-          "pct": 96.9
+          "ok": 287,
+          "tot": 296,
+          "pct": 97.0
         },
         {
           "nome": "Resposta ≤5min",
           "resp": "Tauise",
           "meta": "≤5min",
-          "ok": 516,
-          "tot": 811,
-          "pct": 63.6
+          "ok": 524,
+          "tot": 847,
+          "pct": 61.9
         },
         {
           "nome": "Avaliações positivas",
           "resp": "Tauise",
           "meta": "% positivas",
-          "ok": 97,
-          "tot": 98,
+          "ok": 100,
+          "tot": 101,
           "pct": 99.0
         },
         {
           "nome": "Resposta ≤5min",
           "resp": "Caio",
           "meta": "≤5min",
-          "ok": 935,
-          "tot": 2004,
-          "pct": 46.7
+          "ok": 936,
+          "tot": 2022,
+          "pct": 46.3
         },
         {
           "nome": "Avaliações positivas",
@@ -12751,11 +12769,11 @@
         },
         {
           "tipo": "neg",
-          "txt": "Caio Resposta ≤5min: 46.7% — gargalo do processo."
+          "txt": "Caio Resposta ≤5min: 46.3% — gargalo do processo."
         },
         {
           "tipo": "neu",
-          "txt": "Volume de 6104 cards no período."
+          "txt": "Volume de 6191 cards no período."
         }
       ]
     }
